@@ -4,7 +4,7 @@ Use uma task quando a mudança precisa ficar registrada. Troca simples de texto 
 
 ![Do arquivo da task até a Vercel publicar](tasks.png)
 
-O desenho completo, junto com o CI (a checagem automática) e o deploy, está em [Arquitetura](arquitetura.md).
+O desenho completo, junto com o CI (a checagem automática) e o deploy, está em [Arquitetura](Arquitetura.md).
 
 ## Criar
 

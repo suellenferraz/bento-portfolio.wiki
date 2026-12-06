@@ -8,13 +8,13 @@ Troca de texto não precisa de task: chame `/bento` e edite `app/data/`. Task é
 
 O arquivo da task guarda o status: `rascunho` → `pronta` → `no GitHub (#N)` → `feita`. A branch tem o mesmo nome do arquivo, sem `.md`. O pull request para a `develop` cita a issue com `Refs #N`. A `main` só recebe pull request vindo da `develop`.
 
-Como criar o arquivo e publicar a issue está em [Tasks](tasks.md).
+Como criar o arquivo e publicar a issue está em [Tasks](Tasks-(SDD).md).
 
 ## O que acontece em cada push
 
 ![Commit na main ou na develop: o GitHub Actions verifica e a Vercel publica](push.png)
 
-O passo a passo da conta e do domínio está em [Vercel](vercel.md).
+O passo a passo da conta e do domínio está em [Vercel](Vercel-(Deploy).md).
 
 ## Siglas
 
