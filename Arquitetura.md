@@ -1,5 +1,3 @@
-# Arquitetura
-
 ![Arquitetura: do conteúdo em app/data até o navegador](arquitetura.png)
 
 ## Tasks
