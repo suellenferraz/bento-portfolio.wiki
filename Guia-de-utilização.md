@@ -1,5 +1,3 @@
-# Como usar
-
 Requer Node.js 22 ou superior. O CI (a checagem automática no GitHub) roda no Node 24.
 
 ```bash
