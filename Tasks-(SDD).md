@@ -1,5 +1,3 @@
-# Tasks (SDD)
-
 SDD quer dizer desenvolvimento guiado pela spec: a mudança registrada começa numa task, antes do código.
 
 Use uma task quando a mudança precisa ficar registrada. Troca simples de texto não precisa de task: chame `/bento` e edite `app/data/`.
